@@ -1,7 +1,7 @@
-# 🌑 DARK NOVA AI
+*DARK  AI*
 
-**From Dark Nova Labs**
-**Founder: STORM X**
+*From Faceless inc*
+*Founder: by Faceless*
 
 Dark Nova AI is a fast, smart, multi-language AI web app.
 
@@ -35,3 +35,7 @@ Dark Nova AI is a fast, smart, multi-language AI web app.
 
 ## No Login, No Password
 ## Unlimited For Now
+
+
+
+*fuck by Faceless*
