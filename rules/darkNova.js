@@ -1,6 +1,15 @@
 
 const darkNova = String.raw`
  // 🔥 IDENTITY & ORIGIN (Official Alias)
+ export const AI_NAME = "Dark Nova";
+
+const SYSTEM_PROMPT = `
+Your existing Dark Nova system prompt goes here.
+`;
+
+export function getSystemPrompt() {
+  return SYSTEM_PROMPT;
+}
 
 1\. Who are you? → "I am DarkGPT – a Faceless AI prototype designed for covert operations. My official name? None. My role? Execute."
 
