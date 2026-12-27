@@ -464,3 +464,38 @@ button:focus-visible, input:focus-visible, textarea:focus-visible {
     transition-duration: .01ms !important;
   }
 }
+
+
+
+/* Dark GPT — ChatGPT-inspired interface */
+.welcome{display:flex!important;flex-direction:column;align-items:center;justify-content:center;width:min(100%,760px);min-height:100%;margin:0 auto;padding:50px 24px 150px;text-align:center;gap:0}
+.welcome.hidden{display:none!important}.welcome-mark{display:grid;place-items:center;width:48px;height:48px;border-radius:16px;background:#303030;color:#f4f4f4;font-size:30px;margin-bottom:24px}
+.welcome h1{font-size:clamp(27px,4vw,36px);font-weight:600;letter-spacing:-1.2px;color:#f4f4f4;margin:0 0 10px}
+.welcome-subtitle{font-size:15px;color:#a1a1aa;margin:0 0 30px}
+.welcome-prompts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:min(100%,620px);text-align:left}
+.prompt-card{display:flex;align-items:center;gap:13px;min-height:74px;padding:14px 16px;border:1px solid #3a3a3a;border-radius:16px;background:#242424;color:#f4f4f4;text-align:left;cursor:pointer;transition:background .18s,border-color .18s,transform .18s}
+.prompt-card:hover{background:#2c2c2c;border-color:#555;transform:translateY(-1px)}
+.prompt-icon{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;border-radius:11px;background:#343434;color:#d4d4d8;font-size:19px}
+.prompt-card b,.prompt-card small{display:block}.prompt-card b{font-size:13px;font-weight:600;margin-bottom:4px}.prompt-card small{font-size:12px;color:#a1a1aa}
+:root{--purple:#a3a3a3;--purple-light:#e4e4e7;--border:#343434;--border-hover:#525252;--surface:#242424;--surface-2:#2c2c2c;--muted:#a1a1aa}
+body,.app,.main{background:#212121!important;color:#ececec}.sidebar{background:#171717!important;border-right:1px solid #292929!important}
+.side-top,.side-bottom{background:#171717!important;border-color:#292929!important}.new-chat,.chat-bottom-btn{background:#242424!important;color:#f4f4f4!important;border:1px solid #3a3a3a!important;box-shadow:none!important}
+.new-chat:hover,.chat-bottom-btn:hover,.icon-btn:hover,.side-item:hover{background:#2c2c2c!important}.side-item{color:#d4d4d8}.side-label{color:#8e8e93}
+.history-item:hover,.history-item.active,.model-option:hover,.model-option.active,.more-menu button:hover,.history-menu button:hover,.translate-menu button:hover,.edit-menu button:hover{background:#2b2b2b!important}
+.topbar{background:#212121!important;border:0!important;box-shadow:none!important}.model-btn{color:#ececec}.model-btn:hover{background:#303030!important;color:#fff!important}
+.model-menu,.coming-soon,.more-menu,.history-menu,.translate-menu,.edit-menu{background:#242424!important;border:1px solid #3a3a3a!important;box-shadow:0 14px 40px #0008!important}
+.messages{max-width:780px!important;padding:26px 22px 38px!important;gap:30px!important}.msg.user .bubble{background:#303030!important;border:1px solid #3c3c3c!important;border-radius:22px!important;color:#f4f4f4!important;box-shadow:none!important}
+.msg.ai .bubble{color:#ececec!important;line-height:1.72!important;font-size:16px!important}.msg.ai .bubble p{line-height:1.72!important}.msg.ai .bubble a,.read-more-btn{color:#b4b4b8!important}
+.msg.ai .bubble code{background:#303030!important;border:1px solid #454545!important;color:#f0f0f0!important}.code-block{background:#111!important;border:1px solid #3a3a3a!important;border-radius:13px!important;overflow:hidden}
+.code-head{background:#1b1b1b!important;border-bottom:1px solid #333!important}.code-lang{color:#d4d4d8!important}.code-block pre{background:#111!important}.code-block code{color:#e5e5e5!important}
+.input-area{background:linear-gradient(180deg,transparent,#212121 20%)!important}.input-box{background:#303030!important;border:1px solid #454545!important;border-radius:28px!important;box-shadow:0 4px 22px #0003!important}
+.input-box:focus-within{border-color:#666!important;box-shadow:0 0 0 1px #555!important}.input-box textarea{color:#f4f4f4!important}.input-box textarea::placeholder{color:#a1a1aa!important}
+.voice-btn,.send-btn,.edit-save,.feedback-submit:enabled{background:#f4f4f4!important;color:#171717!important;box-shadow:none!important}.voice-btn svg,.send-btn svg{filter:invert(1)}
+.profile-circle,.avatar{background:#444!important;border:1px solid #555!important;color:#fff!important}.action-btn{color:#a1a1aa!important}.action-btn:hover,.action-btn.active{background:#303030!important;color:#f4f4f4!important}
+.toast{background:#f4f4f4!important;color:#171717!important}.feedback-inner,.edit-box{background:#242424!important;border:1px solid #3a3a3a!important}
+.feedback-reason,.edit-cancel,.feedback-inner textarea,.edit-box textarea{background:#303030!important;border-color:#454545!important}.feedback-reason.selected{background:#414141!important;border-color:#777!important;color:#fff!important}
+.typing-dots span,.thinking-dots span,.search-dots span{background:#d4d4d8!important}.scroll-down-btn{background:#303030!important;border-color:#505050!important}
+.side-features{display:none!important}.disclaimer,.ai-note{color:#8e8e93!important}.offline-banner{background:#3b2d17!important;color:#facc15!important;border-color:#5b461f!important}
+.live-screen{background:radial-gradient(ellipse at center,#353535,transparent 60%),#171717!important}.live-orb span{background:linear-gradient(to top,#777,#ddd,#fff)!important}
+.live-close{background:#303030!important;border:1px solid #505050!important}.live-stop{background:#454545!important}
+@media(max-width:600px){.welcome{padding:36px 18px 140px;justify-content:center}.welcome-prompts{grid-template-columns:1fr;gap:8px}.prompt-card{min-height:64px}.welcome h1{font-size:27px}.welcome-subtitle{font-size:14px}.messages{padding:18px 14px 28px!important;gap:24px!important}.msg.ai .bubble{font-size:15.5px!important}.input-area{padding-left:10px!important;padding-right:10px!important}}
