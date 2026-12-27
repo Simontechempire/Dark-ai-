@@ -1,7 +1,7 @@
 {
-  "name": "dark-nova-ai",
+  "name": "dark-gpt",
   "version": "1.0.0",
-  "description": "Dark Nova AI - Chat like ChatGPT, code, create images, voice, and more",
+  "description": "Dark GPT - AI chat assistant",
   "type": "module",
   "main": "server.js",
   "scripts": {
