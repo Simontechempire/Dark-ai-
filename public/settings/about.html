@@ -1,16 +1,299 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About - Dark Nova AI</title>
+<meta name="theme-color" content="#08070d">
+<meta name="description" content="Discover Dark GPT, an advanced AI assistant for coding, creativity, learning, research and everyday conversations.">
+<title>About - Dark GPT</title>
 <link rel="stylesheet" href="settings.css">
+
+<style>
+:root {
+  --bg: #08070d;
+  --card: #11101a;
+  --card2: #171421;
+  --purple: #a855f7;
+  --purple2: #7c3aed;
+  --text: #f8f5ff;
+  --muted: #a7a1b5;
+  --border: rgba(168,85,247,.17);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.settings-page {
+  max-width: 760px;
+  margin: auto;
+  padding-bottom: 35px;
+}
+
+.settings-top {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(8,7,13,.94);
+  backdrop-filter: blur(18px);
+}
+
+.about-hero {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding: 38px 20px 28px;
+  margin: 15px 0;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(124,58,237,.25),transparent 65%),
+    linear-gradient(145deg,#171020,#0c0a13);
+}
+
+.about-logo {
+  width: 82px;
+  height: 82px;
+  margin: auto auto 17px;
+  display: grid;
+  place-items: center;
+  border-radius: 25px;
+  background: linear-gradient(145deg,#a855f7,#4c1d95);
+  box-shadow: 0 0 40px rgba(168,85,247,.35);
+  color: white;
+  font-size: 43px;
+  font-weight: 900;
+}
+
+.about-hero h2 {
+  font-size: 30px;
+  letter-spacing: -.8px;
+  margin: 0;
+}
+
+.about-version {
+  color: #bd91f5;
+  font-size: 12px;
+  margin: 9px 0;
+}
+
+.about-hero-text {
+  color: var(--muted);
+  line-height: 1.7;
+  max-width: 420px;
+  margin: 15px auto 24px;
+  font-size: 14px;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 10px;
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+}
+
+.about-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.about-stats b {
+  font-size: 21px;
+  color: #c084fc;
+}
+
+.about-stats span {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.about-section {
+  margin: 17px 0;
+  padding: 21px;
+  border-radius: 19px;
+  border: 1px solid var(--border);
+  background: var(--card);
+}
+
+.about-section h3 {
+  margin: 0 0 15px;
+  font-size: 17px;
+}
+
+.about-section p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 11px;
+}
+
+.about-mini {
+  background: var(--card2);
+  border: 1px solid rgba(255,255,255,.045);
+  border-radius: 13px;
+  padding: 14px;
+}
+
+.about-mini b {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.about-mini span {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.model-card {
+  background: var(--card2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  margin-top: 12px;
+}
+
+.model-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.model-top b {
+  font-size: 14px;
+}
+
+.model-card p {
+  margin-bottom: 0;
+}
+
+.badge {
+  font-size: 9px;
+  font-weight: 800;
+  padding: 5px 9px;
+  border-radius: 20px;
+  color: #e9caff;
+  background: rgba(168,85,247,.18);
+}
+
+.badge.green {
+  color: #86efac;
+  background: rgba(34,197,94,.12);
+}
+
+.badge.blue {
+  color: #93c5fd;
+  background: rgba(59,130,246,.14);
+}
+
+.badge.orange {
+  color: #fdba74;
+  background: rgba(249,115,22,.13);
+}
+
+.about-quote {
+  border-left: 3px solid var(--purple);
+  padding-left: 13px;
+  color: #d8b4fe !important;
+  font-style: italic;
+}
+
+.about-feature {
+  display: flex;
+  gap: 13px;
+  align-items: flex-start;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.about-feature:last-child {
+  border-bottom: 0;
+}
+
+.feature-icon {
+  width: 37px;
+  height: 37px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(168,85,247,.13);
+  border-radius: 11px;
+  font-size: 17px;
+}
+
+.feature-info b {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.feature-info span {
+  display: block;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.about-quote-box {
+  text-align: center;
+  padding: 24px 14px;
+  border-radius: 17px;
+  background: linear-gradient(135deg,rgba(124,58,237,.18),rgba(168,85,247,.04));
+  border: 1px solid var(--border);
+}
+
+.about-quote-box h3 {
+  color: #d8b4fe;
+}
+
+.about-quote-box p {
+  margin-bottom: 0;
+}
+
+.settings-footer {
+  text-align: center;
+  font-size: 10px;
+  color: #766b86;
+  letter-spacing: 1px;
+  margin-top: 30px;
+}
+
+@media(max-width:420px) {
+  .about-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .about-section {
+    padding: 17px;
+  }
+
+  .about-hero h2 {
+    font-size: 26px;
+  }
+}
+</style>
 </head>
+
 <body>
 <div class="settings-page">
+
 <header class="settings-top">
 <button class="icon-btn" id="aboutBackBtn" aria-label="Back">
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="m15 18-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+<path d="m15 18-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
 </button>
 <h1>About</h1>
 <div style="width:40px"></div>
@@ -19,75 +302,323 @@
 <!-- HERO -->
 <div class="about-hero">
 <div class="about-logo">D</div>
-<h2>Dark Nova AI</h2>
-<p class="about-version">Version 1.0.0 • Built by Dark Nova Labs</p>
-<p class="about-hero-text">The fast, smart AI assistant for everyone. Ask anything, get clear answers in seconds.</p>
+<h2>Dark GPT</h2>
+<p class="about-version">Version 2.0.0 • Built by Dark GPT Labs</p>
+<p class="about-hero-text">
+Your intelligent AI companion for thinking, learning, coding,
+creating, researching and solving everyday problems.
+</p>
+
 <div class="about-stats">
-<div><b>2</b><span>AI Models</span></div>
-<div><b>&lt;1s</b><span>Fast Answers</span></div>
-<div><b>24/7</b><span>Always On</span></div>
+<div><b>Multi</b><span>AI Engines</span></div>
+<div><b>24/7</b><span>Availability</span></div>
+<div><b>∞</b><span>Possibilities</span></div>
 </div>
 </div>
 
 <!-- WHAT IS IT -->
 <div class="about-section">
-<h3>What is Dark Nova AI?</h3>
-<p>Dark Nova AI is a smart AI assistant built for speed, clarity, and real conversation. It helps you think, learn, create, and get things done — from school work and coding to news, business ideas, and everyday life.</p>
-<p>Just ask in your own words. No complicated commands. Dark Nova understands you like a real friend, and answers like an expert.</p>
+<h3>What is Dark GPT?</h3>
+<p>
+Dark GPT is an advanced AI assistant designed to make artificial
+intelligence accessible, useful and powerful. It helps users
+understand complicated topics, solve problems, write code,
+generate ideas, learn new skills and complete everyday tasks.
+</p>
+<p>
+From simple conversations to advanced software engineering,
+Dark GPT brings multiple AI capabilities together in one
+intelligent platform.
+</p>
 </div>
 
 <!-- WHY -->
 <div class="about-section">
-<h3>Why Dark Nova?</h3>
+<h3>Why Dark GPT?</h3>
 <div class="about-grid">
-<div class="about-mini"><b>⚡ Super Fast</b><span>Groq Fast answers in under a second. No waiting.</span></div>
-<div class="about-mini"><b>🧠 Deep & Smart</b><span>Gemini Smart for reasoning, long answers, and hard questions.</span></div>
-<div class="about-mini"><b>🌍 Always Current</b><span>Real-time web search for latest news, sports, and prices.</span></div>
-<div class="about-mini"><b>🗣️ Speaks To You</b><span>Listen with Bixby, Siri, Male and Female voices.</span></div>
+
+<div class="about-mini">
+<b>⚡ Intelligent Speed</b>
+<span>Fast AI responses through supported high-performance models.</span>
+</div>
+
+<div class="about-mini">
+<b>🧠 Advanced Reasoning</b>
+<span>Detailed problem-solving, explanations and complex analysis.</span>
+</div>
+
+<div class="about-mini">
+<b>💻 Coding Intelligence</b>
+<span>Programming, debugging, APIs, databases and software development.</span>
+</div>
+
+<div class="about-mini">
+<b>🌍 Web Research</b>
+<span>Access current information through integrated web search.</span>
+</div>
+
+<div class="about-mini">
+<b>🖼️ Image Intelligence</b>
+<span>Image understanding and generation through supported integrations.</span>
+</div>
+
+<div class="about-mini">
+<b>🎙️ Voice Experience</b>
+<span>Speech input and AI voice responses through supported services.</span>
+</div>
+
+<div class="about-mini">
+<b>📁 File Intelligence</b>
+<span>Analyze supported documents, files and uploaded content.</span>
+</div>
+
+<div class="about-mini">
+<b>🔐 Security First</b>
+<span>Privacy-conscious design and responsible AI assistance.</span>
+</div>
+
 </div>
 </div>
 
 <!-- MODELS -->
 <div class="about-section">
-<h3>Powered by Two Engines</h3>
+<h3>Powered by Advanced AI Models</h3>
+
 <div class="model-card">
-<div class="model-top"><b>Gemini Smart</b><span class="badge">DEEP</span></div>
-<p>For deep reasoning, school, coding, and long explanations. Think before it speaks.</p>
+<div class="model-top">
+<b>Gemini Models</b>
+<span class="badge blue">INTELLIGENCE</span>
 </div>
+<p>
+Advanced reasoning, long-context understanding, coding,
+multimodal capabilities and complex problem-solving.
+</p>
+</div>
+
 <div class="model-card">
-<div class="model-top"><b>Groq Fast</b><span class="badge green">FAST</span></div>
-<p>For instant chats, quick questions, and real-time answers. Built for speed.</p>
+<div class="model-top">
+<b>Groq Models</b>
+<span class="badge green">HIGH SPEED</span>
+</div>
+<p>
+Fast inference for everyday conversations, programming,
+quick answers and responsive AI experiences.
+</p>
+</div>
+
+<div class="model-card">
+<div class="model-top">
+<b>Future AI Integrations</b>
+<span class="badge orange">EXPANDING</span>
+</div>
+<p>
+A flexible architecture designed to support additional AI
+providers and models as integrations become available.
+</p>
+</div>
+</div>
+
+<!-- MODEL ROUTING -->
+<div class="about-section">
+<h3>Intelligent Model Experience</h3>
+
+<div class="about-feature">
+<div class="feature-icon">🧠</div>
+<div class="feature-info">
+<b>Smart Model Selection</b>
+<span>Route supported tasks to suitable AI providers based on configured capabilities.</span>
+</div>
+</div>
+
+<div class="about-feature">
+<div class="feature-icon">⚡</div>
+<div class="feature-info">
+<b>Fast Response Mode</b>
+<span>Prioritize speed for everyday questions and quick conversations.</span>
+</div>
+</div>
+
+<div class="about-feature">
+<div class="feature-icon">🔬</div>
+<div class="feature-info">
+<b>Deep Thinking Mode</b>
+<span>Use supported reasoning models for complicated problems and technical tasks.</span>
+</div>
+</div>
+
+<div class="about-feature">
+<div class="feature-icon">🔄</div>
+<div class="feature-info">
+<b>Flexible AI Providers</b>
+<span>Allow supported models to be configured and updated without redesigning the entire interface.</span>
+</div>
+</div>
+</div>
+
+<!-- CAPABILITIES -->
+<div class="about-section">
+<h3>Everything in One AI Platform</h3>
+
+<div class="about-feature">
+<div class="feature-icon">💬</div>
+<div class="feature-info">
+<b>Natural Conversations</b>
+<span>Ask questions, explore ideas and continue conversations naturally.</span>
+</div>
+</div>
+
+<div class="about-feature">
+<div class="feature-icon">👨‍💻</div>
+<div class="feature-info">
+<b>Software Engineering</b>
+<span>Build applications, debug errors, understand code and develop complete projects.</span>
+</div>
+</div>
+
+<div class="about-feature">
+<div class="feature-icon">📚</div>
+<div class="feature-info">
+<b>Learning Assistant</b>
+<span>Study subjects, solve mathematical problems and understand difficult concepts.</span>
+</div>
+</div>
+
+<div class="about-feature">
+<div class="feature-icon">✍️</div>
+<div class="feature-info">
+<b>Writing and Creativity</b>
+<span>Create articles, business plans, stories, scripts and professional documents.</span>
+</div>
+</div>
+
+<div class="about-feature">
+<div class="feature-icon">🔎</div>
+<div class="feature-info">
+<b>Research Assistant</b>
+<span>Explore information and analyze available research sources.</span>
+</div>
 </div>
 </div>
 
 <!-- MISSION -->
 <div class="about-section">
 <h3>Our Mission</h3>
-<p>We believe powerful AI should not only be for big countries and big companies. It should be for students in Uganda, creators in Africa, and everyone in the world.</p>
-<p>Dark Nova Labs is building AI that is simple, fast, affordable, and made for real people — in your pocket, in your language, for your life.</p>
-<p class="about-quote">"Built with love in Uganda, for the world."</p>
+<p>
+Our mission is to make advanced artificial intelligence
+accessible to everyone, regardless of location, experience
+or technical background.
+</p>
+<p>
+We believe AI should empower students, developers, businesses,
+creators and everyday people to achieve more.
+</p>
+
+<div class="about-quote-box">
+<h3>Think Beyond Limits.</h3>
+<p>One platform. Multiple possibilities. Intelligent assistance.</p>
+</div>
 </div>
 
 <!-- PRIVACY -->
 <div class="about-section">
-<h3>Your Privacy</h3>
-<p>Your chats stay in your browser. We don't sell your data. You can clear your history anytime from Settings > History. You are in control.</p>
+<h3>Privacy and Security</h3>
+
+<div class="about-feature">
+<div class="feature-icon">🔒</div>
+<div class="feature-info">
+<b>Data Protection</b>
+<span>Security-conscious handling of user information and credentials.</span>
+</div>
+</div>
+
+<div class="about-feature">
+<div class="feature-icon">🛡️</div>
+<div class="feature-info">
+<b>Secure Architecture</b>
+<span>Designed around secure authentication, access controls and responsible data handling.</span>
+</div>
+</div>
+
+<div class="about-feature">
+<div class="feature-icon">⚙️</div>
+<div class="feature-info">
+<b>User Control</b>
+<span>Available history and privacy controls depend on the application's implemented features.</span>
+</div>
+</div>
+
+<p>
+Your information is handled according to the application's
+actual privacy policy and configured data storage providers.
+</p>
+</div>
+
+<!-- FUTURE -->
+<div class="about-section">
+<h3>What's Coming Next?</h3>
+
+<div class="about-feature">
+<div class="feature-icon">🎨</div>
+<div class="feature-info">
+<b>Advanced Image Generation</b>
+<span>More creative tools through supported image-generation providers.</span>
+</div>
+</div>
+
+<div class="about-feature">
+<div class="feature-icon">🎧</div>
+<div class="feature-info">
+<b>Live Voice Conversations</b>
+<span>More natural voice interactions as supported integrations expand.</span>
+</div>
+</div>
+
+<div class="about-feature">
+<div class="feature-icon">🧩</div>
+<div class="feature-info">
+<b>More AI Models</b>
+<span>Additional providers, models and configurable intelligence modes.</span>
+</div>
+</div>
 </div>
 
 <!-- LINKS -->
 <div class="settings-list" style="margin-top:20px">
+
 <button class="settings-row" id="aboutHelpBtn">
-<span class="row-left"><span class="row-icon">?</span><span class="row-text"><b>Help</b><span>How to use Dark Nova</span></span></span>
-<svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="m9 18 6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span class="row-left">
+<span class="row-icon">?</span>
+<span class="row-text">
+<b>Help Center</b>
+<span>Learn how to use Dark GPT</span>
+</span>
+</span>
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+<path d="m9 18 6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
 </button>
+
 <button class="settings-row" id="aboutContactBtn">
-<span class="row-left"><span class="row-icon">✉</span><span class="row-text"><b>Contact</b><span>Talk to Dark Nova Labs</span></span></span>
-<svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="m9 18 6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span class="row-left">
+<span class="row-icon">✉</span>
+<span class="row-text">
+<b>Contact Support</b>
+<span>Talk to the Dark GPT team</span>
+</span>
+</span>
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+<path d="m9 18 6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
 </button>
+
 </div>
 
-<p class="settings-footer">@ALL RIGHTS REVERSED BY THE DARKNOVA LABS</p>
+<p class="settings-footer">
+© 2026 DARK GPT LABS. ALL RIGHTS RESERVED.
+</p>
+
 </div>
+
 <script src="about.js"></script>
 </body>
-  </html>
+</html>
